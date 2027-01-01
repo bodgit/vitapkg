@@ -1,0 +1,13 @@
+# Package samples and archives
+*.pkg
+*.zip
+
+# Extracted output and reference extractions
+/test/
+/txk/
+/unchartered/
+
+# Build output
+/vitapkg
+*.test
+*.out
